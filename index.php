@@ -1,29 +1,15 @@
 <?php
-include ('./partials/header.php');
-include ('./conn/conn.php');
-?>
+/**
+ * Landing / Role Redirect Entry Point
+ */
 
-<div class="main">
-    <div class="main-container">
-    <h1>Online Quiz App</h1>
-        <div class="border-line"></div>
+declare(strict_types=1);
 
-            <div class="selection-container">
-                <h3>Select user type</h3>
-                <div class="user-selection-button">
-                <a href="student.php">
-                    <button>Student</button>
-                </a>
+require_once __DIR__ . '/includes/auth.php';
 
-                <a href="teacher.php">
-                    <button>Teacher</button>
-                </a>
+$user = currentUser();
+if ($user) {
+    redirectByRole($user['role']);
+}
 
-            </div>
-
-        </div>
-    </div>
-
-</div>
-
-<?php include ('./partials/footer.php') ?>
+redirect('login.php');

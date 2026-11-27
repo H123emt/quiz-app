@@ -1,0 +1,15 @@
+{
+    "name": "quiz-system/online-quiz-system",
+    "description": "Production-quality Online Quiz System in PHP 8+, MySQL 8, and Vanilla JS",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^2.0"
+    },
+    "autoload": {
+        "files": [
+            "config/config.php",
+            "includes/functions.php"
+        ]
+    }
+}

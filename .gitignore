@@ -1,0 +1,7 @@
+/vendor/
+/uploads/csv/*.csv
+/uploads/pdf/*.pdf
+/uploads/logs/*.log
+!.gitkeep
+.DS_Store
+Thumbs.db
